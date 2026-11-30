@@ -1,0 +1,21 @@
+# Ninelle – Pregnancy Tracker App
+
+> Ninelle ("Ninelle Pregnancy Baby Tracker") is a pregnancy and baby tracker app for Android (iOS planned) that follows a pregnancy week by week. Available in 13 languages including English and Turkish (Türkçe: hamilelik takip uygulaması). No account required; data is stored on the user's phone.
+
+## Key facts
+- Platform: Android (Google Play package com.ninelle.pregnancy); iOS coming later
+- Price: free; optional Premium (weekly, annual with free trial, or one-time) unlocks all guides, kick counter, contraction timer, bump diary, birth plan
+- Languages: English, Turkish, Spanish, Portuguese, German, French, Italian, Dutch, Russian, Arabic, Japanese, Korean, Traditional Chinese
+- Features: pregnancy week by week (weeks 4–40) with baby size compared to fruit, length and weight; due date calculator; daily pregnancy articles; 12 pregnancy guides; pregnancy timeline; bump photo diary; weight tracker; appointment calendar; hospital bag checklist; trimester to-do and shopping list; hundreds of baby names; share progress with family
+- Privacy: no sign-up, no ads, no analytics SDKs; pregnancy data stays on device
+- Tools: kick counter, contraction timer, birth plan
+- Not a medical device; general information only
+
+## Links
+- [Download on Google Play](https://play.google.com/store/apps/details?id=com.ninelle.pregnancy)
+- [Pregnancy week by week](https://melih756.github.io/ninelle/pregnancy-week-by-week/)
+- [Due date calculator](https://melih756.github.io/ninelle/due-date-calculator/)
+- [Pregnancy guides](https://melih756.github.io/ninelle/guides/)
+- [Pregnancy timeline](https://melih756.github.io/ninelle/pregnancy-timeline/)
+- [Hafta hafta gebelik (Türkçe)](https://melih756.github.io/ninelle/tr/hafta-hafta-gebelik/)
+- [Privacy policy](https://melih756.github.io/ninelle/privacy/)
